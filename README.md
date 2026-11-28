@@ -23,9 +23,49 @@ Nanotechnology Engineering student at the University of Waterloo. I build resear
 
 ---
 
-## Tools I use
+## 🛠️ Tools I use
 
-- **Languages:** Python · Rust · TypeScript · JavaScript · Java · MATLAB · LaTeX
-- **Scientific Python:** NumPy · SciPy · Pandas · Matplotlib · PyVista / VTK · NGSolve · Streamlit
-- **Tooling:** Git · GitHub Actions · pytest · Docker · WSL / Linux · Ollama
-- **Hardware:** KiCad · Voltera V-One · SolidWorks · COMSOL
+**💻 Languages**
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge" />
+  <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" />
+</p>
+
+**🔬 Scientific Python**
+
+<p>
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img alt="SciPy" src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img alt="PyVista / VTK" src="https://img.shields.io/badge/PyVista%20%2F%20VTK-2B5B84?style=for-the-badge" />
+  <img alt="NGSolve" src="https://img.shields.io/badge/NGSolve-4B5563?style=for-the-badge" />
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
+
+**🧰 Tooling**
+
+<p>
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img alt="Linux / WSL" src="https://img.shields.io/badge/Linux%20%2F%20WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img alt="Qt" src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" />
+</p>
+
+**⚙️ Hardware & simulation**
+
+<p>
+  <img alt="KiCad" src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" />
+  <img alt="Voltera V-One" src="https://img.shields.io/badge/Voltera%20V--One-1F2937?style=for-the-badge" />
+  <img alt="SolidWorks" src="https://img.shields.io/badge/SolidWorks-E2231A?style=for-the-badge&logo=dassaultsystemes&logoColor=white" />
+  <img alt="COMSOL" src="https://img.shields.io/badge/COMSOL-005CA9?style=for-the-badge" />
+</p>
