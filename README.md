@@ -25,7 +25,7 @@ Nanotechnology Engineering student at the University of Waterloo. I build resear
 
 ## Tools I use
 
-**Languages:** Python · Rust · TypeScript · JavaScript · Java · MATLAB · LaTeX
-**Scientific Python:** NumPy · SciPy · Pandas · Matplotlib · PyVista / VTK · NGSolve · Streamlit
-**Tooling:** Git · GitHub Actions · pytest · Docker · WSL / Linux · Ollama
-**Hardware:** KiCad · Voltera V-One · SolidWorks · COMSOL
+- **Languages:** Python · Rust · TypeScript · JavaScript · Java · MATLAB · LaTeX
+- **Scientific Python:** NumPy · SciPy · Pandas · Matplotlib · PyVista / VTK · NGSolve · Streamlit
+- **Tooling:** Git · GitHub Actions · pytest · Docker · WSL / Linux · Ollama
+- **Hardware:** KiCad · Voltera V-One · SolidWorks · COMSOL
